@@ -27,14 +27,6 @@
 ;;   R levels reflect genuine changes in population state, not artifacts of
 ;;   measuring over different neighborhood sizes.
 ;;
-;; RESEARCH QUESTIONS:
-;;   RQ1 (Existence): Can the dual-metric framework detect a phenomenon —
-;;        the Silo Trap — that global-only measurement cannot? Is it
-;;        prevalent among fragmented outcomes, or a rare edge case?
-;;   RQ2 (Parameter Ranking): Among R, q, F, q/F, and L, which parameters
-;;        most strongly influence the probability of the Silo Trap, and
-;;        in what rank order?
-;;
 ;; EXPERIMENTAL DESIGN:
 ;;   Full factorial: F (3,5,7,9) x q (5,9,11,15,17) x R (1,2,3) x
 ;;   L (7,11,17,21,25) = 300 combinations x 30 replications = 9,000 runs.
